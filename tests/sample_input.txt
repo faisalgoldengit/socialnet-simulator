@@ -1,0 +1,23 @@
+ADD USER Alice
+ADD USER bob
+ADD USER charlie
+ADD USER dave
+ADD USER erin
+ADD USER zoe
+ADD FRIEND alice BOB
+ADD FRIEND alice charlie
+ADD FRIEND bob dave
+ADD FRIEND charlie dave
+ADD FRIEND bob erin
+LIST FRIENDS alice
+SUGGEST FRIENDS alice 5
+SUGGEST FRIENDS alice 1
+SUGGEST FRIENDS alice 0
+DEGREES OF SEPARATION alice erin
+DEGREES OF SEPARATION alice alice
+DEGREES OF SEPARATION alice zoe
+ADD POST alice "First post"
+ADD POST alice "Second post"
+ADD POST alice "Third post"
+OUTPUT POSTS alice 2
+OUTPUT POSTS ALICE -1
